@@ -71,14 +71,20 @@ abbr{text-decoration:underline dotted var(--accent);cursor:help}
 @media(max-width:600px){.themesel span{display:none}.themesel select{max-width:128px;padding:6px 8px}nav .wrap{padding:8px 12px}}
 details.card{margin-bottom:10px;cursor:pointer}details.card summary{font-size:1.02rem}details.card p{margin-top:.8em;color:var(--mute)}
 section{scroll-margin-top:50px}
-.reflex-list{display:grid;gap:12px}
-.reflex{position:relative;padding-left:76px;min-height:84px}
-.reflex:before{content:attr(data-n);position:absolute;left:18px;top:16px;width:42px;height:42px;border-radius:50%;background:var(--bg2);border:2px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font:700 1.2rem var(--head)}
-.reflex.top{background:linear-gradient(135deg,#3a1218,#2a0d12);border:2px solid #ff4d4d;box-shadow:0 0 24px rgba(255,77,77,.28);padding-top:18px;padding-bottom:22px}
-.reflex.top:before{background:#ff4d4d;border-color:#ff4d4d;color:#fff;width:50px;height:50px;font-size:1.5rem}
-.reflex.top h3{font-size:1.5rem;color:#fff}
-.reflex.top p{color:#ffd9d9;font-size:1rem}
-.badge{display:inline-block;background:#ff4d4d;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
-[data-theme=gta] .reflex.top{background:linear-gradient(135deg,#5a0f3a,#3a0b33);border-color:#ff3d9a;box-shadow:0 0 28px rgba(255,61,154,.5)}
+.reflex{position:relative}
+.reflex:before{content:attr(data-n);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:2px solid var(--accent);color:var(--accent);font:700 .95rem var(--head);margin-bottom:10px}
+.reflex h3{margin-bottom:.4em}
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+.reflex.top{border:2px solid transparent;background:linear-gradient(#2a0d12,#2a0d12) padding-box,conic-gradient(from var(--ang),#ff4d4d,#ffb347,#fff25c,#ff4d4d 60%,#ff4d4d) border-box;animation:spin 3.5s linear infinite,pulse 2.4s ease-in-out infinite;transform:translateY(-4px)}
+.reflex.top:before{background:#ff4d4d;border-color:#ff4d4d;color:#fff}
+.reflex.top h3{color:#fff}.reflex.top p{color:#ffd9d9}
+.reflex.top:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.14) 50%,transparent 65%);background-size:250% 100%;animation:shine 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes spin{to{--ang:360deg}}
+@keyframes pulse{50%{box-shadow:0 0 34px rgba(255,77,77,.55)}0%,100%{box-shadow:0 0 16px rgba(255,77,77,.25)}}
+@keyframes shine{0%{background-position:150% 0}60%,100%{background-position:-50% 0}}
+.badge{display:inline-block;background:#ff4d4d;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin:0 0 8px 8px;vertical-align:top}
+.reflex.top:before{margin-bottom:8px}
+[data-theme=gta] .reflex.top{background:linear-gradient(#3a0b33,#3a0b33) padding-box,conic-gradient(from var(--ang),#ff3d9a,#ffb13d,#2de2e6,#ff3d9a 60%,#ff3d9a) border-box}
 [data-theme=gta] .reflex.top:before,[data-theme=gta] .badge{background:#ff3d9a;border-color:#ff3d9a}
-@media(max-width:600px){.reflex{padding-left:66px}.reflex:before{left:12px}}
+@media(prefers-reduced-motion:reduce){.reflex.top,.reflex.top:after{animation:none}}
+
