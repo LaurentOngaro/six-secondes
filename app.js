@@ -23,3 +23,15 @@ steps.forEach(s=>{s.checked=!!saved[s.id];s.addEventListener('change',upd)});upd
 const sel=document.getElementById('theme');
 sel.value=document.documentElement.dataset.theme||'classique';
 sel.addEventListener('change',()=>{document.documentElement.dataset.theme=sel.value;try{localStorage.setItem('six-theme',sel.value)}catch(e){}});
+
+// Cartes réflexes : bonus au verso
+const rcards=[...document.querySelectorAll('.reflex')],seen=new Set(),bc=document.getElementById('bonuscount');
+function setFlip(card,on){card.classList.toggle('flipped',on);
+ card.querySelector('.rf-front').toggleAttribute('inert',on);card.querySelector('.rf-back').toggleAttribute('inert',!on);
+ card.querySelector('.bonus-btn').setAttribute('aria-expanded',on);
+ if(on){card.classList.remove('burst');void card.offsetWidth;card.classList.add('burst');seen.add(card.dataset.n);
+  bc.textContent='Bonus découverts : '+seen.size+' / 5'+(seen.size===5?' — collection complète, bravo.':'');bc.classList.toggle('all',seen.size===5);
+  setTimeout(()=>card.querySelector('.back-btn').focus({preventScroll:true}),450)}
+ else setTimeout(()=>card.querySelector('.bonus-btn').focus({preventScroll:true}),450)}
+rcards.forEach(c=>{c.querySelector('.bonus-btn').addEventListener('click',()=>setFlip(c,true));
+ c.querySelector('.back-btn').addEventListener('click',()=>setFlip(c,false))});
