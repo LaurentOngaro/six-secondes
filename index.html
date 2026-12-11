@@ -5,7 +5,15 @@
 <meta property="og:title" content="Six secondes pour tout perdre, une heure pour vous protéger">
 <meta property="og:description" content="Guide pratique et sans jargon pour sécuriser votre compte Google et votre vie numérique.">
 <link rel="stylesheet" href="style.css"><script>try{var th=localStorage.getItem("six-theme");if(th)document.documentElement.dataset.theme=th}catch(e){}</script></head><body>
-<nav><div class="wrap"><div class="links"><a href="#risque">Le risque</a><a href="#diagnostic">Diagnostic</a><a href="#histoire">L'histoire</a><a href="#menaces">Les menaces</a><a href="#plan">Plan d'action</a><a href="#reflexes">Réflexes</a><a href="#urgence">Urgence</a><a href="#faq">FAQ</a><a href="#outils">Outils</a></div><label class="themesel"><span>Thème</span> <select id="theme" aria-label="Choisir le thème"><option value="classique">Classique</option><option value="gta">Néon Vice (GTA VI)</option></select></label></div></nav>
+<nav><div class="wrap"><div class="links"><a href="#risque">Le risque</a><a href="#diagnostic">Diagnostic</a><a href="#histoire">L'histoire</a><a href="#menaces">Les menaces</a><a href="#plan">Plan d'action</a><a href="#reflexes">Réflexes</a><a href="#urgence">Urgence</a><a href="#faq">FAQ</a><a href="#outils">Outils</a><a href="types-de-vol.html">7 types de vol</a></div><label class="themesel"><span>Thème</span> <select id="theme" aria-label="Choisir le thème"><option value="classique">Classique</option><option value="gta">Néon Vice (GTA VI)</option></select></label></div></nav>
+<a class="sticker" id="sticker" href="types-de-vol.html" aria-label="Découvrez comment faire plaisir à un voleur : voir les 7 types de vol de compte">
+<span class="st-new">Nouveau</span>
+<svg class="gift" viewBox="0 0 80 80" aria-hidden="true"><g class="sparks"><path d="M14 22l3 6 6 3-6 3-3 6-3-6-6-3 6-3z"/><path d="M66 14l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/><path d="M60 40l2 3 3 2-3 2-2 3-2-3-3-2 3-2z"/></g>
+<rect class="box" x="16" y="38" width="48" height="32" rx="3"/><rect class="rib" x="36" y="38" width="8" height="32"/>
+<g class="lid"><rect class="lidr" x="12" y="28" width="56" height="12" rx="3"/><rect class="rib" x="36" y="28" width="8" height="12"/><path class="bow" d="M40 28c-10-12-22-4-14 0M40 28c10-12 22-4 14 0" /></g></svg>
+<span class="st-txt">Découvrez comment faire plaisir à un&nbsp;voleur</span>
+<span class="st-sub">Les 7 portes d'entrée →</span></a>
+<button class="st-close" id="stClose" type="button" aria-label="Masquer l'annonce">×</button>
 <header class="hero"><div class="wrap">
 <div class="timer" aria-hidden="true"><span id="timer">0</span> s</div>
 <h1>Six secondes pour tout perdre.<br>Une heure pour vous protéger.</h1>
@@ -72,11 +80,11 @@
 <div class="gain">Ce que vous gagnez : une intrusion n’emporte plus tout.</div></div></label></div>
 
 <div class="step"><label><input type="checkbox" id="s2"><div><h3>2. Sortir vos mots de passe du navigateur</h3><div class="t">Environ 20 min</div>
-<ul><li>Adoptez un gestionnaire indépendant, par exemple Proton Pass.</li><li>Un mot de passe unique d'au moins 15 caractères par service, généré par l'outil.</li><li>Videz ensuite le gestionnaire intégré à Chrome.</li></ul>
+<ul><li>Adoptez un gestionnaire indépendant de votre navigateur : <b>Bitwarden</b> (gratuit, open source) ou Proton Pass, par exemple.</li><li>Un mot de passe unique d'au moins 15 caractères par service, généré par l'outil.</li><li>Videz ensuite le gestionnaire intégré à Chrome.</li></ul>
 <div class="gain">Ce que vous gagnez : une fuite sur un site n'en compromet plus un autre.</div></div></label></div>
 
 <div class="step"><label><input type="checkbox" id="s3"><div><h3>3. Séparer la double authentification</h3><div class="t">Environ 10 min</div>
-<ul><li>Activez la validation en deux étapes partout.</li><li>Préférez une application d'authentification tierce à la notification Google, ou à un outil synchronisé sur le même compte.</li></ul>
+<ul><li>Activez la validation en deux étapes partout.</li><li>Préférez une application d'authentification tierce à la notification Google, ou à un outil synchronisé sur le même compte.</li><li>Peu de gens le savent : <b>Bitwarden Authenticator</b> est une excellente alternative gratuite à Google Authenticator.</li></ul>
 <div class="gain">Ce que vous gagnez : le pirate qui entre ne récupère pas vos codes.</div></div></label></div>
 
 <div class="step"><label><input type="checkbox" id="s4"><div><h3>4. Abandonner « Se connecter avec Google »</h3><div class="t">Environ 10 min, à étaler</div>
@@ -131,8 +139,8 @@
 <section id="outils"><div class="wrap">
 <span class="tag">Boîte à outils</span><h2>Réflexes et ressources</h2>
 <div class="grid">
-<div class="card"><h3>Gestionnaire de mots de passe</h3><p>Exemple cité dans la vidéo : Proton Pass. Choisissez un outil indépendant de votre navigateur.</p></div>
-<div class="card"><h3>Application d'authentification</h3><p>Une application tierce, non liée à votre compte Google.</p></div>
+<div class="card"><h3>Gestionnaire de mots de passe</h3><p>Bitwarden (gratuit, open source) ou Proton Pass, cité dans la vidéo. Choisissez un outil indépendant de votre navigateur.</p></div>
+<div class="card"><h3>Application d'authentification</h3><p>Une application tierce, non liée à votre compte Google. <a href="types-de-vol.html#bitwarden">Pourquoi Bitwarden Authenticator</a> est une alternative sérieuse à Google Authenticator.</p></div>
 <div class="card"><h3>Clé physique</h3><p>Une clé USB de type YubiKey, pour les comptes critiques.</p></div>
 <div class="card"><h3>Réflexe d'urgence</h3><p>Alerte inattendue : refusez, changez le mot de passe, déconnectez les sessions. Ne demandez pas l'avis d'un moteur de recherche ou d'une IA pour la contredire.</p></div></div>
 <div class="callout">Une règle simple à retenir : <b>ne jamais confier toutes les clés de sa maison au même porte-clés.</b></div>
@@ -140,4 +148,4 @@
 </div></section>
 
 <footer><div class="wrap">Guide pédagogique inspiré de <a href="https://www.youtube.com/watch?v=brbVC9oVL4s">cette vidéo</a>. Aucun traceur, aucun cookie, aucune donnée collectée. Les faits de l'histoire sont ceux du témoignage de la vidéo. Sources complémentaires : <a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-de-compte">Cybermalveillance.gouv.fr</a>, <a href="https://landing.google.com/intl/fr/advancedprotection/">Protection Avancée de Google</a>, <a href="https://haveibeenpwned.com/">Have I Been Pwned</a>.</div></footer>
-<script src="app.js"></script></body></html>
+<script src="theme.js"></script><script src="app.js"></script></body></html>

@@ -105,3 +105,59 @@ section{scroll-margin-top:50px}
 [data-theme=gta] .reflex.top .rf-back{background:linear-gradient(160deg,#4a0f3a,#3a2208);border-color:#ffb13d}
 @media(prefers-reduced-motion:reduce){.reflex.top .rf-front,.reflex.top .rf-front:after,.reflex.burst .rf-flash{animation:none}.rf-inner{transition:none}}
 
+
+/* Sticker promo façon magazine */
+.sticker{position:fixed;right:18px;bottom:18px;z-index:20;width:184px;padding:18px 12px 14px;text-align:center;text-decoration:none;color:#1a1205;background:#ffd23f;border:3px solid #1a1205;border-radius:34px 40px 34px 42px;box-shadow:5px 6px 0 rgba(0,0,0,.45);transform:rotate(-7deg);transition:transform .25s;animation:wob 4s ease-in-out infinite;display:flex;flex-direction:column;align-items:center;gap:2px}
+.sticker:hover,.sticker:focus-visible{transform:rotate(0) scale(1.07);animation:none}
+.st-new{position:absolute;top:-10px;left:6px;background:#ff3d5a;color:#fff;font:700 .68rem/1 system-ui;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;transform:rotate(-8deg);border:2px solid #1a1205}
+.st-txt{font:700 .86rem/1.15 var(--head);text-transform:uppercase;letter-spacing:.01em}
+.st-sub{font:700 .7rem/1.2 system-ui;margin-top:3px;text-decoration:underline}
+.gift{width:64px;height:64px;overflow:visible}
+.gift .box{fill:#ff3d5a;stroke:#1a1205;stroke-width:2.5}.gift .rib{fill:#fff;stroke:#1a1205;stroke-width:2}
+.gift .lidr{fill:#ff6b4a;stroke:#1a1205;stroke-width:2.5}.gift .bow{fill:none;stroke:#1a1205;stroke-width:3;stroke-linecap:round}
+.gift .lid{transform-box:fill-box;transform-origin:0% 100%;animation:lid 3.2s ease-in-out infinite}
+.gift .sparks path{fill:#fff;stroke:#1a1205;stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center;animation:spk 3.2s ease-in-out infinite}
+.gift .sparks path:nth-child(2){animation-delay:.15s}.gift .sparks path:nth-child(3){animation-delay:.3s}
+@keyframes lid{0%,30%{transform:none}45%,70%{transform:translate(-6px,-14px) rotate(-24deg)}85%,100%{transform:none}}
+@keyframes spk{0%,35%{opacity:0;transform:scale(.3)}50%,68%{opacity:1;transform:scale(1.1)}85%,100%{opacity:0;transform:scale(.3)}}
+@keyframes wob{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(-4deg) translateY(-3px)}}
+.st-close{position:fixed;right:10px;bottom:150px;z-index:21;width:26px;height:26px;border-radius:50%;border:2px solid #1a1205;background:#fff;color:#1a1205;font:700 1rem/1 system-ui;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.st-hide{display:none}
+[data-theme=gta] .sticker{background:linear-gradient(135deg,#ffe14d,#ff9a3c)}
+@media(max-width:600px){.sticker{width:140px;right:10px;bottom:10px;padding:10px 8px}.gift{width:48px;height:48px}.st-txt{font-size:.74rem}.st-sub{font-size:.62rem}.st-close{bottom:118px;right:4px}}
+@media(prefers-reduced-motion:reduce){.sticker,.gift .lid,.gift .sparks path{animation:none}.gift .lid{transform:translate(-6px,-14px) rotate(-24deg)}.gift .sparks path{opacity:1}}
+@media print{.sticker,.st-close{display:none}}
+
+/* Page types de vol */
+.wrap.wide{max-width:1100px}
+.phead{padding:50px 0 20px}
+.ptitle{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:clamp(1.8rem,5vw,3rem)}
+.ptitle .skull{width:1.2em;height:1.2em;fill:var(--accent)}
+.pt1{background:#fff;color:#111;padding:.05em .3em}.pt2{background:var(--accent);color:var(--btnink);padding:.05em .3em}
+.tgrid{display:grid;gap:14px;grid-template-columns:repeat(12,1fr)}
+.tcard{grid-column:span 3;position:relative;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.tcard:nth-child(n+5){grid-column:span 4}
+.tcard:hover{border-left-color:var(--accent);transform:translateY(-3px)}
+.tn{position:absolute;top:12px;right:14px;font:.78rem ui-monospace,monospace;color:var(--mute)}
+.th{display:flex;gap:10px;align-items:center;margin-bottom:6px;padding-right:26px}
+.th h3{margin:0;font-size:1.05rem;line-height:1.2}
+.ti{flex:none;width:38px;height:38px;border-radius:8px;background:var(--bg2);display:flex;align-items:center;justify-content:center}
+.ti svg{width:22px;height:22px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ttag{color:var(--accent);font-weight:600;font-size:.95rem;margin:.4em 0 .8em;padding-bottom:.7em;border-bottom:1px solid var(--line)}
+.tcard ul{list-style:none;padding:0;margin:0 0 1em;font-size:.93rem;color:var(--mute)}
+.tcard li{padding-left:16px;position:relative;margin-bottom:.6em}
+.tcard li:before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;background:var(--mute);opacity:.7}
+.tcard li b{color:var(--ink)}
+.par{margin-top:auto!important;background:var(--bg2);border-radius:8px;padding:10px 12px;font-size:.88rem;color:var(--ink)!important;border-left:3px solid var(--ok)}
+.par b{color:var(--ok)}
+.note{color:var(--mute);font-size:.88rem;margin-top:18px}
+.bw{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin:20px 0}
+.bwc{position:relative;padding:22px}.bwc ul{margin:.6em 0 0;padding-left:1.1em;color:var(--mute);font-size:.95rem}.bwc li{margin-bottom:.5em}
+.bwb{position:absolute;top:-12px;left:18px;background:var(--accent);color:var(--btnink);font:700 .9rem var(--head);width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.bwc.hot{border:2px solid var(--ok);box-shadow:0 0 22px rgba(95,212,160,.25)}.bwc.hot h3:after{content:" · peu connu";font:700 .72rem system-ui;color:var(--ok);letter-spacing:.06em;text-transform:uppercase}
+[data-theme=gta] .pt1{background:#fff4fb}[data-theme=gta] .pt2{background:#2de2e6;color:#06201f}
+[data-theme=gta] .bwc.hot{border-color:#2de2e6;box-shadow:0 0 22px rgba(45,226,230,.35)}[data-theme=gta] .par{border-left-color:#2de2e6}[data-theme=gta] .par b{color:#2de2e6}
+@media(max-width:1000px){.tcard,.tcard:nth-child(n+5){grid-column:span 6}.tcard:last-child{grid-column:span 12}}
+@media(max-width:620px){.tcard,.tcard:nth-child(n+5),.tcard:last-child{grid-column:span 12}}
+[data-theme=gta] a.sticker,a.sticker{color:#1a1205}
+@media(max-width:600px){.sticker{width:128px;padding:14px 6px 8px}.st-sub{display:none}.st-close{bottom:104px}}

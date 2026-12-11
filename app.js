@@ -19,11 +19,6 @@ steps.forEach(s=>s.closest('.step').classList.toggle('done',s.checked));
 try{localStorage.setItem('six-s',JSON.stringify(Object.fromEntries(steps.map(s=>[s.id,s.checked]))))}catch(e){}}
 steps.forEach(s=>{s.checked=!!saved[s.id];s.addEventListener('change',upd)});upd();
 
-// Sélecteur de thème
-const sel=document.getElementById('theme');
-sel.value=document.documentElement.dataset.theme||'classique';
-sel.addEventListener('change',()=>{document.documentElement.dataset.theme=sel.value;try{localStorage.setItem('six-theme',sel.value)}catch(e){}});
-
 // Cartes réflexes : bonus au verso
 const rcards=[...document.querySelectorAll('.reflex')],seen=new Set(),bc=document.getElementById('bonuscount');
 function setFlip(card,on){card.classList.toggle('flipped',on);
@@ -35,3 +30,8 @@ function setFlip(card,on){card.classList.toggle('flipped',on);
  else setTimeout(()=>card.querySelector('.bonus-btn').focus({preventScroll:true}),450)}
 rcards.forEach(c=>{c.querySelector('.bonus-btn').addEventListener('click',()=>setFlip(c,true));
  c.querySelector('.back-btn').addEventListener('click',()=>setFlip(c,false))});
+
+// Sticker promo : masquable pour la session
+const stk=document.getElementById('sticker'),stc=document.getElementById('stClose');
+try{if(sessionStorage.getItem('six-st')){stk.classList.add('st-hide');stc.classList.add('st-hide')}}catch(e){}
+stc.addEventListener('click',()=>{stk.classList.add('st-hide');stc.classList.add('st-hide');try{sessionStorage.setItem('six-st','1')}catch(e){}});
