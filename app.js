@@ -18,3 +18,8 @@ cnt.textContent=d+' / '+steps.length+(d===steps.length?' — bravo, vous êtes s
 steps.forEach(s=>s.closest('.step').classList.toggle('done',s.checked));
 try{localStorage.setItem('six-s',JSON.stringify(Object.fromEntries(steps.map(s=>[s.id,s.checked]))))}catch(e){}}
 steps.forEach(s=>{s.checked=!!saved[s.id];s.addEventListener('change',upd)});upd();
+
+// Sélecteur de thème
+const sel=document.getElementById('theme');
+sel.value=document.documentElement.dataset.theme||'classique';
+sel.addEventListener('change',()=>{document.documentElement.dataset.theme=sel.value;try{localStorage.setItem('six-theme',sel.value)}catch(e){}});
