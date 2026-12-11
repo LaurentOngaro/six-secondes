@@ -69,3 +69,5 @@ abbr{text-decoration:underline dotted var(--accent);cursor:help}
 [data-theme=gta] a{color:#2de2e6}
 [data-theme=gta] .btn{color:#fff}
 @media(max-width:600px){.themesel span{display:none}.themesel select{max-width:128px;padding:6px 8px}nav .wrap{padding:8px 12px}}
+details.card{margin-bottom:10px;cursor:pointer}details.card summary{font-size:1.02rem}details.card p{margin-top:.8em;color:var(--mute)}
+section{scroll-margin-top:50px}
